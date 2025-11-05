@@ -1,4 +1,4 @@
-# === Create README.md ===
+
 readme = """# California Housing Price Prediction using Regression Models
 
 ## Project Overview
@@ -61,7 +61,7 @@ Open `california_housing_regression.ipynb` in Colab or Jupyter and run cells.
 with open("README.md", "w", encoding="utf-8") as f:
     f.write(readme)
 
-# === Minimal requirements (pin if you prefer exact versions) ===
+# === Minimal requirements ===
 reqs = """pandas
 scikit-learn
 matplotlib
